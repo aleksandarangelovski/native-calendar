@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336439400480",
+    "project_id": "native-calendar-e993e",
+    "storage_bucket": "native-calendar-e993e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336439400480:android:cf63e401f992428d9a0445",
+        "android_client_info": {
+          "package_name": "com.calendarmeetings"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYiKo8e47H2BmJSEf8v8N2bMMvhmnCCDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
